@@ -1,5 +1,5 @@
 /* ==========================================================================
-   API Verse - AI Model APIs Dataset with SVG Paths (Complete 62 Providers)
+   API Verse - AI Model APIs Dataset with SVG Paths (Complete 63 Providers)
    ========================================================================== */
 
 const AI_APIS = [
@@ -75,13 +75,21 @@ const AI_APIS = [
     env: "REPLICATE_API_TOKEN"
   },
 
-  // --- Multi-Model Aggregators & Routers (11-18) ---
+  // --- Multi-Model Aggregators & Routers (11-19) ---
   {
     name: "OpenRouter",
     desc: "Unified API gateway offering standardized access to hundreds of LLMs.",
     url: "https://openrouter.ai/keys",
     svg: "../assets/all SVGs/openrouter.svg",
     env: "OPENROUTER_API_KEY"
+  },
+  {
+    name: "Vooqi API (伍六七API)",
+    desc: "Paid, third-party multi-model API gateway operated independently of model vendors.",
+    url: "https://vooqi.xyz/",
+    svg: "",
+    // Example client-side variable name, not a provider-required setting.
+    env: "VOOQI_API_KEY"
   },
   {
     name: "Fireworks AI",
@@ -133,7 +141,7 @@ const AI_APIS = [
     env: "BASETEN_API_KEY"
   },
 
-  // --- Image & Video Generation APIs (19-28) ---
+  // --- Image & Video Generation APIs (20-29) ---
   {
     name: "Stability AI",
     desc: "API suite for Stable Diffusion 3, Ultra, Flux image generation, and 3D modeling.",
@@ -205,7 +213,7 @@ const AI_APIS = [
     env: "USEAPI_TOKEN"
   },
 
-  // --- Voice, Speech & Audio AI (29-36) ---
+  // --- Voice, Speech & Audio AI (30-37) ---
   {
     name: "ElevenLabs",
     desc: "Industry-leading AI voice generator, text-to-speech, and voice cloning platform.",
@@ -263,7 +271,7 @@ const AI_APIS = [
     env: "UDIO_API_KEY"
   },
 
-  // --- Vector Databases & Search RAG Infrastructure (37-44) ---
+  // --- Vector Databases & Search RAG Infrastructure (38-45) ---
   {
     name: "Pinecone",
     desc: "Serverless vector database designed for real-time similarity search and RAG.",
@@ -321,7 +329,7 @@ const AI_APIS = [
     env: "EXA_API_KEY"
   },
 
-  // --- Specialized & Frontier AI Platforms (45-54) ---
+  // --- Specialized & Frontier AI Platforms (46-55) ---
   {
     name: "AI21 Labs (Jurassic)",
     desc: "Enterprise language models, Task-Specific APIs, and contextual rephrase engines.",
@@ -393,7 +401,7 @@ const AI_APIS = [
     env: "LANGCHAIN_API_KEY"
   },
 
-  // --- Enterprise AI & Video/Avatar Platforms (55-62) ---
+  // --- Enterprise AI & Video/Avatar Platforms (56-63) ---
   {
     name: "HeyGen API",
     desc: "AI avatar generation, video localization, and voice-driven spokesperson APIs.",
